@@ -32,7 +32,7 @@
     "@modelcontextprotocol/server-filesystem": "^2026.1.14",
     "@mseep/git-mcp-server": "^2.1.4",
     "@playwright/mcp": "^0.0.68",
-    "@tailwindcss/vite": "4.0",
+    "@tailwindcss/vite": "4.3",
     "@thelord/mcp-cloudflare": "^1.6.0",
     "dexie": "^4.3.0",
     "diff": "^8.0.3",
@@ -49,8 +49,8 @@
     "ws": "^8.18.0"
   },
   "devDependencies": {
-    "@vitejs/plugin-vue": "^5.2.4",
-    "vite": "^5.4.21",
+    "@vitejs/plugin-vue": "^6.0.7",
+    "vite": "^8.1.0",
     "wrangler": "^4.83.0"
   }
 }
